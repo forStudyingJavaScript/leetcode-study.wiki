@@ -6,14 +6,35 @@
   [neetcode 150 사이트 바로가기](https://neetcode.io/practice)
 
 
+<br/>
+
+---
+
+[week 1 ~ 4](#week-1--4)
+
+[week 5 ~ 8](#week-5--8)
+
+[week 9 ~ 12](#week-9--12)
+
+[week 13 ~ 16](#week-13--16)
+
+[week 17 ~ 20](#week-17--20)
+
+[week 21 ~ 24](#week-21--24)
+
+[week 24 ~ ](#week-24--)
+
+---
+
 </div>
+
+
 
 
 
 <br/>
 
-[week 1 ~ 4](#week-13--16)
-[week 1 ~ 4](#week-13--16)
+<br/>
 
 <br/>
 
@@ -289,7 +310,7 @@ Decode Ways | https://leetcode.com/problems/decode-ways
 Remove Nth Node from End of List | https://leetcode.com/problems/remove-nth-node-from-end-of-list
 Find Minimum in Rotated Sorted Arrays | https://leetcode.com/problems/find-minimum-in-rotated-sorted-arrays
 
-
+# week 21 ~ 24
 
 ### 21주
 
@@ -329,6 +350,9 @@ Set Matrix Zeroes | https://leetcode.com/problems/set-matrix-zeroes
 Design Twitter | https://leetcode.com/problems/design-twitter
 
 
+
+
+# week 24 ~
 
 ### 24주
 
