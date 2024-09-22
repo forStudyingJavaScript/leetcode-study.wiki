@@ -46,7 +46,7 @@
 문제이름 | 문제링크
 -- | --
 Contains Duplicate | https://leetcode.com/problems/contains-duplicate
-Missing numbers | https://leetcode.com/problems/missing-numbers
+Missing number | https://leetcode.com/problems/missing-number
 Best Time to buy and sell stock | https://leetcode.com/problems/best-time-to-buy-and-sell-stock
 Meeting Rooms | https://leetcode.com/problems/meeting-rooms
 3Sum | https://leetcode.com/problems/3sum
