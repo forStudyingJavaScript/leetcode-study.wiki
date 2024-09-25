@@ -160,7 +160,7 @@ Diameter of Binary Tree | https://leetcode.com/problems/diameter-of-binary-tree
 -- | --
 Binary Tree Level Order Traversal | https://leetcode.com/problems/binary-tree-level-order-traversal
 Subtree Of Another Tree | https://leetcode.com/problems/subtree-of-another-tree
-House Robbers II | https://leetcode.com/problems/house-robbers-ii
+House Robber II | https://leetcode.com/problems/house-robber-ii
 Course Schedule | https://leetcode.com/problems/course-schedule
 Evaluate Reverse Polish Notation | https://leetcode.com/problems/evaluate-reverse-polish-notation
 
@@ -172,7 +172,7 @@ Evaluate Reverse Polish Notation | https://leetcode.com/problems/evaluate-revers
 -- | --
 Merge Intervals | https://leetcode.com/problems/merge-intervals
 Min Cost to Connect all points | https://leetcode.com/problems/min-cost-to-connect-all-points
-Lowest Common ancestor of Binary Search Tree | https://leetcode.com/problems/lowest-common-ancestor-of-binary-search-tree
+Lowest Common ancestor of a Binary Search Tree | https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree
 Word Break | https://leetcode.com/problems/word-break
 Kth largest element in an Array | https://leetcode.com/problems/kth-largest-element-in-an-array
 
@@ -184,7 +184,7 @@ Kth largest element in an Array | https://leetcode.com/problems/kth-largest-elem
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 문제이름 | 문제링크
 -- | --
-Reverse integers | https://leetcode.com/problems/reverse-integers
+Reverse integer | https://leetcode.com/problems/reverse-integer
 Network Delay Time | https://leetcode.com/problems/network-delay-time
 Combination Sum | https://leetcode.com/problems/combination-sum
 Detect Squares | https://leetcode.com/problems/detect-squares
@@ -201,7 +201,7 @@ Insert Interval | https://leetcode.com/problems/insert-interval
 Two Sum II Input Array Is Sorted | https://leetcode.com/problems/two-sum-ii-input-array-is-sorted
 Clone Graph | https://leetcode.com/problems/clone-graph
 Reorder List | https://leetcode.com/problems/reorder-list
-Task Scheduling | https://leetcode.com/problems/task-scheduling
+Task Scheduler | https://leetcode.com/problems/task-scheduler
 Generate Parentheses | https://leetcode.com/problems/generate-parentheses
 
 # week 13 ~ 16
@@ -224,10 +224,10 @@ Daily Temperatures | https://leetcode.com/problems/daily-temperatures
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 문제이름 | 문제링크
 -- | --
-Meeting Rooms II | https://leetcode.com/problems/meeting-rooms-ii
+Meeting Rooms II | ~~https://leetcode.com/problems/meeting-rooms-ii~~ (https://neetcode.io/problems/meeting-schedule-ii)
 Rotting Oranges | https://leetcode.com/problems/rotting-oranges
 Copy List With Random Pointer | https://leetcode.com/problems/copy-list-with-random-pointer
-Pow(x, n ) | https://leetcode.com/problems/pow(x,-n-)
+Pow(x, n ) | https://leetcode.com/problems/powx-n
 Jump Game | https://leetcode.com/problems/jump-game
 
 
@@ -250,7 +250,7 @@ Gas Station | https://leetcode.com/problems/gas-station
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 문제이름 | 문제링크
 -- | --
-Longest Repeating Charater Replacement | https://leetcode.com/problems/longest-repeating-charater-replacement
+Longest Repeating Character Replacement | https://leetcode.com/problems/longest-repeating-character-replacement
 Implement Trie Prefix Tree | https://leetcode.com/problems/implement-trie-prefix-tree
 Add Two Numbers | https://leetcode.com/problems/add-two-numbers
 Valid Parenthesis String | https://leetcode.com/problems/valid-parenthesis-string
@@ -267,7 +267,7 @@ Longest Substring without Repeating Characters | https://leetcode.com/problems/l
 Longest Increasing Subsequence | https://leetcode.com/problems/longest-increasing-subsequence
 Permutations | https://leetcode.com/problems/permutations
 Multiply Strings | https://leetcode.com/problems/multiply-strings
-Largest Recatngle in Histogram | https://leetcode.com/problems/largest-recatngle-in-histogram
+Largest Rectangle in Histogram | https://leetcode.com/problems/largest-rectangle-in-histogram
 
 
 
@@ -292,7 +292,7 @@ Partition Labels | https://leetcode.com/problems/partition-labels
 -- | --
 Kth Smallest Element in a Bst | https://leetcode.com/problems/kth-smallest-element-in-a-bst
 Partition Equal Subset Sum | https://leetcode.com/problems/partition-equal-subset-sum
-Letter combinations of phone number | https://leetcode.com/problems/letter-combinations-of-phone-number
+Letter combinations of a phone number | https://leetcode.com/problems/letter-combinations-of-a-phone-number
 Car Fleet | https://leetcode.com/problems/car-fleet
 Search a 2D Matrix | https://leetcode.com/problems/search-a-2d-matrix
 
@@ -308,7 +308,7 @@ Container with most Water | https://leetcode.com/problems/container-with-most-wa
 Validate Binary Search Tree | https://leetcode.com/problems/validate-binary-search-tree
 Decode Ways | https://leetcode.com/problems/decode-ways
 Remove Nth Node from End of List | https://leetcode.com/problems/remove-nth-node-from-end-of-list
-Find Minimum in Rotated Sorted Arrays | https://leetcode.com/problems/find-minimum-in-rotated-sorted-arrays
+Find Minimum in Rotated Sorted Array | https://leetcode.com/problems/find-minimum-in-rotated-sorted-array
 
 # week 21 ~ 24
 
@@ -319,7 +319,7 @@ Find Minimum in Rotated Sorted Arrays | https://leetcode.com/problems/find-minim
 -- | --
 Permutation In String | https://leetcode.com/problems/permutation-in-string
 N Queens | https://leetcode.com/problems/n-queens
-LRU Chache | https://leetcode.com/problems/lru-chache
+LRU Cache | https://leetcode.com/problems/lru-cache
 Jump Game II | https://leetcode.com/problems/jump-game-ii
 Median of two Sorted Arrays | https://leetcode.com/problems/median-of-two-sorted-arrays
 
@@ -345,7 +345,7 @@ Longest Common Subsequence | https://leetcode.com/problems/longest-common-subseq
 -- | --
 Swim in Rising Water | https://leetcode.com/problems/swim-in-rising-water
 Construct Binary Tree FromPreorder and inorder Traversal | https://leetcode.com/problems/construct-binary-tree-frompreorder-and-inorder-traversal
-Graph Valid Tree | https://leetcode.com/problems/graph-valid-tree
+Graph Valid Tree | ~~https://leetcode.com/problems/graph-valid-tree~~ https://neetcode.io/problems/valid-tree
 Set Matrix Zeroes | https://leetcode.com/problems/set-matrix-zeroes
 Design Twitter | https://leetcode.com/problems/design-twitter
 
@@ -360,7 +360,7 @@ Design Twitter | https://leetcode.com/problems/design-twitter
 문제이름 | 문제링크
 -- | --
 Serialize and Deserialize Binary Tree | https://leetcode.com/problems/serialize-and-deserialize-binary-tree
-Palindromic Substring | https://leetcode.com/problems/palindromic-substring
+Palindromic Substrings | https://leetcode.com/problems/palindromic-substrings
 Course Schedule II | https://leetcode.com/problems/course-schedule-ii
 Maximum Subarray | https://leetcode.com/problems/maximum-subarray
 Coin Change II | https://leetcode.com/problems/coin-change-ii
@@ -373,7 +373,7 @@ Coin Change II | https://leetcode.com/problems/coin-change-ii
 문제이름 | 문제링크
 -- | --
 Combination sum II | https://leetcode.com/problems/combination-sum-ii
-Hands of Straights | https://leetcode.com/problems/hands-of-straights
+Hand of Straights | https://leetcode.com/problems/hand-of-straights
 Best Time to buy and sell stock with cooldown | https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown
 Target Sum | https://leetcode.com/problems/target-sum
 Edit Distance | https://leetcode.com/problems/edit-distance
@@ -385,10 +385,10 @@ Edit Distance | https://leetcode.com/problems/edit-distance
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 문제이름 | 문제링크
 -- | --
-Non Overlapping Interval | https://leetcode.com/problems/non-overlapping-interval
-Alien Dictionary | https://leetcode.com/problems/alien-dictionary
+Non Overlapping Intervals | https://leetcode.com/problems/non-overlapping-intervals
+Alien Dictionary | ~~https://leetcode.com/problems/alien-dictionary~~ https://neetcode.io/problems/foreign-dictionary
 Longest Palindromic Substring | https://leetcode.com/problems/longest-palindromic-substring
-Walls and Gates | https://leetcode.com/problems/walls-and-gates
+Walls and Gates | ~~https://leetcode.com/problems/walls-and-gates~~ https://neetcode.io/problems/islands-and-treasure
 Merge K Sorted Lists | https://leetcode.com/problems/merge-k-sorted-lists
 
 
@@ -399,7 +399,7 @@ Merge K Sorted Lists | https://leetcode.com/problems/merge-k-sorted-lists
 문제이름 | 문제링크
 -- | --
 Word Search II | https://leetcode.com/problems/word-search-ii
-Mearge Triplets to Form Target Triplets | https://leetcode.com/problems/mearge-triplets-to-form-target-triplets
+Merge Triplets to Form Target Triplet | https://leetcode.com/problems/merge-triplets-to-form-target-triplet
 Interleaving String | https://leetcode.com/problems/interleaving-string
 Longest Increasing Path in a Matrix | https://leetcode.com/problems/longest-increasing-path-in-a-matrix
 Time Based Key Value Store | https://leetcode.com/problems/time-based-key-value-store
@@ -413,8 +413,8 @@ Time Based Key Value Store | https://leetcode.com/problems/time-based-key-value-
 -- | --
 Surrounded Regions | https://leetcode.com/problems/surrounded-regions
 Word Ladder | https://leetcode.com/problems/word-ladder
-Reverse Nodes in K Groups | https://leetcode.com/problems/reverse-nodes-in-k-groups
-Unique Path | https://leetcode.com/problems/unique-path
+Reverse Nodes in K Group | https://leetcode.com/problems/reverse-nodes-in-k-group
+Unique Paths | https://leetcode.com/problems/unique-paths
 Distinct Subsequences | https://leetcode.com/problems/distinct-subsequences
 
 
@@ -439,7 +439,7 @@ Burst Balloons | https://leetcode.com/problems/burst-balloons
 -- | --
 Minimum Window Substring | https://leetcode.com/problems/minimum-window-substring
 Reconstruct Itinerary | https://leetcode.com/problems/reconstruct-itinerary
-Number of connected Components in an Undirected Graph | https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph
+Number of connected Components in an Undirected Graph | ~~https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph~~ https://neetcode.io/problems/count-connected-components
 Regular Expression Matching | https://leetcode.com/problems/regular-expression-matching
 Koko Eating Bananas | https://leetcode.com/problems/koko-eating-bananas
 
