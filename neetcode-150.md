@@ -62,10 +62,10 @@ Meeting Rooms | ~~(pro) https://leetcode.com/problems/meeting-rooms~~  https://n
 문제이름 | 문제링크
 -- | --
 Valid Anagram | https://leetcode.com/problems/valid-anagram
-Product of Arrays Except Self | https://leetcode.com/problems/product-of-arrays-except-self
+Product of Arrays Except Self | https://leetcode.com/problems/product-of-array-except-self
 Number of 1 Bits | https://leetcode.com/problems/number-of-1-bits
-SameTree | https://leetcode.com/problems/sametree
-MinCost Climbing Stairs | https://leetcode.com/problems/mincost-climbing-stairs
+Same Tree | https://leetcode.com/problems/same-tree
+Min Cost Climbing Stairs | https://leetcode.com/problems/min-cost-climbing-stairs
 
 
 
@@ -91,7 +91,7 @@ Reverse Linked list | https://leetcode.com/problems/reverse-linked-list
 -- | --
 Two Sum | https://leetcode.com/problems/two-sum
 Maximum Depth of Binary Tree | https://leetcode.com/problems/maximum-depth-of-binary-tree
-Linkd List Cycle | https://leetcode.com/problems/linkd-list-cycle
+Linked List Cycle | https://leetcode.com/problems/linked-list-cycle
 Happy Number | https://leetcode.com/problems/happy-number
 Valid Parentheses | https://leetcode.com/problems/valid-parentheses
 
@@ -103,7 +103,7 @@ Valid Parentheses | https://leetcode.com/problems/valid-parentheses
 문제이름 | 문제링크
 -- | --
 Counting Bits | https://leetcode.com/problems/counting-bits
-Climibing Stairs | https://leetcode.com/problems/climibing-stairs
+Climbing Stairs | https://leetcode.com/problems/climbing-stairs
 Merge two Sorted Lists | https://leetcode.com/problems/merge-two-sorted-lists
 Rotate Image | https://leetcode.com/problems/rotate-image
 Last Stone Weight | https://leetcode.com/problems/last-stone-weight
@@ -117,11 +117,11 @@ Last Stone Weight | https://leetcode.com/problems/last-stone-weight
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 문제이름 | 문제링크
 -- | --
-Encode and Decode Strings | https://leetcode.com/problems/encode-and-decode-strings
-House Robbers | https://leetcode.com/problems/house-robbers
+Encode and Decode Strings(271) | ~~https://leetcode.com/problems/encode-and-decode-strings~~ https://neetcode.io/problems/string-encode-and-decode
+House Robber | https://leetcode.com/problems/house-robber
 Plus One | https://leetcode.com/problems/plus-one
 Kth Largest Element in a Stream | https://leetcode.com/problems/kth-largest-element-in-a-stream
-Binray Search | https://leetcode.com/problems/binray-search
+Binary Search | https://leetcode.com/problems/binary-search
 
 
 
